@@ -36,8 +36,6 @@ gemini extensions install https://github.com/AceDataCloud/SunoGemini --ref v0.1.
 
 4. 按需设置有效期、用量限制、Allowed APIs。基础歌曲与任务流程需 `/suno/audios`、`/suno/tasks`；只允许所需操作。生成前核对[当前价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunogemini_zh_before_run)。
 
-![可选：创建独立 API Key](../_assets/tutorial/create-api-key-en.png)
-
 图片是已有真实脱敏 Ace 密钥界面，示例名称来自 Dify 教程；本扩展请填写 `Gemini CLI Suno`。原拍摄日期未标，2026-10-18 回读并目检。它不是 Gemini 安装截图；[来源与限制](../_assets/tutorial/sources.json)。
 
 只复制 Token 值，不带 `Bearer `、引号或脱敏字符。`platform-...` 管理 Token 不能替代服务 Key；试用额度以当前账号页面为准。

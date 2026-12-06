@@ -36,9 +36,7 @@ Look for **suno-by-ace-data-cloud**, published from **AceDataCloud/SunoGemini**.
 
 4. Review expiration, usage limits and **Allowed APIs**. For the basic song and task workflow, allow `/suno/audios` and `/suno/tasks`. Grant only the operations you intend to call. Check [current pricing](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=sunogemini_readme_before_run) before a paid operation.
 
-![Optional dedicated API key](_assets/tutorial/create-api-key-en.png)
-
-The screenshot's example name is from an existing Dify tutorial; use `Gemini CLI Suno` here. It is a real shared Ace key-management screen, not a Gemini installation result. Original capture date was not published; retrieved and reviewed 2026-10-18. [Image sources and limitations](_assets/tutorial/sources.json).
+Use `Gemini CLI Suno` here. It is a real shared Ace key-management screen, not a Gemini installation result. Original capture date was not published; retrieved and reviewed 2026-10-18. [Image sources and limitations](_assets/tutorial/sources.json).
 
 Copy the raw token only: no `Bearer ` prefix, quotes or masked screenshot characters. A `platform-...` account-management token cannot replace a service API key. Trial allowances and account permissions are whatever your current account shows.
 
