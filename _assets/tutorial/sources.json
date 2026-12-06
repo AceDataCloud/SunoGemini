@@ -8,14 +8,6 @@
     "limits": "Shared Ace Key setup only; not proof of Gemini CLI installation or audio generation."
   },
   {
-    "file": "_assets/tutorial/create-api-key-en.png",
-    "type": "existing-masked-screenshot",
-    "source_url": "https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png",
-    "page_url": "https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md",
-    "source_date": "2026-10-18 retrieved; original capture date not specified",
-    "limits": "Shared Ace Key setup only; not proof of Gemini CLI installation or audio generation."
-  },
-  {
     "file": "_assets/tutorial/gemini-cli-reference.png",
     "type": "official-screenshot-edit",
     "source_url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/ed96faedfd5571f055c44f2c9509d62321d1138d/docs/assets/gemini-screenshot.png",
