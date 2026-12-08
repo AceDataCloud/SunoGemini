@@ -1,5 +1,7 @@
 # Suno by Ace Data Cloud for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/SunoMCP`. On an existing installation, run `gemini extensions update suno-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 Create Suno songs, instrumental music, custom lyrics and covers from Gemini CLI, then retrieve results using the original task ID. This independent extension is provided by **Ace Data Cloud**; it is not an official Suno or Google product.
 
 [简体中文](readme/README_zh_Hans.md) · [Current API and pricing](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=sunogemini_readme_pricing)

@@ -1,6 +1,6 @@
 {
   "name": "suno-by-ace-data-cloud",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Suno music generation, custom songs, lyrics guidance, covers and same-task results via Ace Data Cloud. Independent integration, not Suno official.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
@@ -29,5 +29,6 @@
       "envVar": "ACEDATACLOUD_SUNO_TOKEN",
       "sensitive": true
     }
-  ]
+  ],
+  "migratedTo": "https://github.com/AceDataCloud/SunoMCP"
 }

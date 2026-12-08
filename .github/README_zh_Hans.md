@@ -1,5 +1,7 @@
 <!-- Generated from readme/README_zh_Hans.md by AceDataCloud/Index plans/plugin-readme-audit/render_channel_readmes.py. -->
 
+新安装使用 `gemini extensions install https://github.com/AceDataCloud/SunoMCP`。已有用户可运行 `gemini extensions update suno-by-ace-data-cloud`，按提示更新至迁移版，再检查更新以切换来源。保留原有的扩展名称和凭据设置。固定旧标签的安装请改用新仓库 URL。
+
 # Gemini CLI 的 Suno by Ace Data Cloud 扩展
 
 在 Gemini CLI 对话中使用 Suno 创作歌曲、纯音乐、自定义歌词与翻唱，再按原任务 ID 查询结果。此扩展由 **Ace Data Cloud** 独立提供，不是 Suno 或 Google 官方产品。
