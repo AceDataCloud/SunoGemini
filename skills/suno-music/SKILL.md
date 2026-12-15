@@ -5,6 +5,8 @@ description: Create Suno songs, instrumental music, custom lyrics and covers thr
 
 # Suno music with Ace Data Cloud
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## Choose the workflow
 
 Use the `suno-by-ace-data-cloud` MCP server. Gemini CLI may prefix its tool names; select the tools actually loaded in the session.
