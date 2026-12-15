@@ -4,6 +4,8 @@ Create Suno songs, instrumental music, custom lyrics and covers from Gemini CLI,
 
 [简体中文](readme/README_zh_Hans.md) · [Current API and pricing](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=sunogemini_readme_pricing)
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## 1. Install the extension
 
 Install [Google Gemini CLI](https://geminicli.com/docs/get-started/installation/) and complete its current model authentication first. Tested with **Gemini CLI 0.64.0**. Google currently directs unpaid-tier / Google One users to [Antigravity CLI](https://github.com/google-gemini/gemini-cli#readme); this extension targets Gemini CLI and does not claim Antigravity compatibility.

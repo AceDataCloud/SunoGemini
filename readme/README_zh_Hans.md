@@ -4,6 +4,8 @@
 
 [English](../README.md) · [当前 API 与价格](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=sunogemini_zh_pricing)
 
+在 `suno_generate_music` 的 `model` 参数中传入 `chirp-v6.1` 或 `chirp-v6.1-wild`。通过 `suno_list_models` 可查看当前型号。
+
 ## 1. 安装扩展
 
 先安装 [Google Gemini CLI](https://geminicli.com/docs/get-started/installation/)并完成当前可用的模型登录。本包验证版本为 **0.64.0**。Google 当前将免费层/Google One 用户引导至 [Antigravity CLI](https://github.com/google-gemini/gemini-cli#readme)；本扩展面向 Gemini CLI，不承诺 Antigravity 兼容。
